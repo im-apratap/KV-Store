@@ -1,0 +1,7 @@
+# Runtime WAL data
+data/
+*.wal
+
+# Built binaries
+/ringkv
+/bench
